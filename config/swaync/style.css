@@ -1,0 +1,252 @@
+/***
+ *    ┏┓┓ ┏┏┓┓┏┳┓┏┓  ┏┓┓┏┏┓┳┓┏┓┏┓┳┓┏┓┏┓┏┳┓
+ *    ┗┓┃┃┃┣┫┗┫┃┃┃ ━━┣ ┃┃┣ ┣┫┣ ┃┃┣┫┣ ┗┓ ┃ 
+ *    ┗┛┗┻┛┛┗┗┛┛┗┗┛  ┗┛┗┛┗┛┛┗┻ ┗┛┛┗┗┛┗┛ ┻ 
+ *                                        
+ */
+
+@import "../../.cache/wal/colors-waybar.css";
+/*
+@define-color background         @background;
+@define-color color0-darker shade(@color0, 0.8);
+@define-color color5      @color5;
+@define-color color1       @color1;
+@define-color color5        @color5;
+@define-color foreground          @foreground;
+@define-color background       @background;
+*/
+/* Colors */
+
+/*
+@define-color background 	    #272e33;
+@define-color color0 	    #475258;
+@define-color color0-darker #414b50;
+@define-color color5    	    #83c092;
+@define-color color1     	    #e67e80;
+@define-color color5           #83c092;
+@define-color foreground 	    #d3c6aa;
+@define-color background 	    #272e33;
+*/
+
+/* Config */
+
+* {
+    font-family: "JetbrainsMono NFP SemiBold";
+    font-style: italic;
+}
+
+/* Notification */
+
+.notification {
+    background: @background;
+    color: @foreground;
+    border: 3px solid @color5;
+    border-radius: 10px;
+    padding:10px;
+}
+
+.body {
+  color: @foreground;
+}
+
+.summary {
+  font-size: 16px;
+  font-weight: 700;
+  background: @background;
+  color: @color5;
+  text-shadow: none;
+}
+
+.time {
+  font-size: 16px;
+  font-weight: 700;
+  background: @background;
+  color: @foreground;
+  text-shadow: none;
+  margin-right: 18px;
+}
+
+.close-button {
+  background-color: @color1;
+  color: @background;
+  margin-top: 5px;
+  margin-right: 5px;
+  border-radius: 6px;
+}
+
+.notification-default-action:hover,
+.notification-action:hover {
+    color: @foreground;
+    background: transparent;
+}
+
+.notification.critical progress {
+  background-color: @color1;
+}
+
+.notification.low progress,
+.notification.normal progress {
+  background-color: @color5;
+}
+
+/* Control Center */
+
+.control-center {
+    background-color: @background;
+    color: @foreground;
+    border: 3px solid @color5;
+    padding: 10px;
+}
+
+/* Notifications expanded-group */
+
+.notification-group {
+  background-color: transparent;
+  margin: 2px 8px 2px 8px;
+  font-size: 14px;
+
+}
+
+.notification-group-icon {
+  color: @foreground;
+}
+
+.notification-group-headers {
+  color: @foreground;
+}
+
+.notification-group-collapse-button,
+.notification-group-close-all-button {
+  background: @color5;
+  color: @background;
+  margin: 4px; 
+  border-radius: 6px;
+  padding: 4px;
+}
+
+.notification-group-collapse-button:hover,
+.notification-group-close-all-button:hover {
+  background: @color1;
+  color: @background;
+}  
+
+
+/* widget title */
+.widget-title {
+  color: @foreground;
+}
+.widget-title>button {
+  font-size: 1rem;
+  color: @foreground;
+  background: shade(@color0, 0.8);
+  box-shadow: none;
+}
+
+.widget-title>button:hover {
+  background: @color1;
+  color: @background;
+}
+
+/* widget button grid */
+button {
+    border: 0px;
+    min-width: 35px;
+    background: @color0;
+}
+
+.widget-buttons-grid {
+  font-size: x-large;
+  background: shade(@color0, 0.8);
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button {
+    color: @foreground;
+    margin: 8px;
+    padding: 10px;
+}
+
+.widget-buttons-grid>flowbox>flowboxchild>button:hover {
+  background: (@foreground, 0.55);
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button.toggle:checked {
+  background: @color5;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button.toggle:checked label {
+    color: @background;
+}
+
+
+
+
+/* dnd widget */
+.widget-dnd {
+  background: @background;
+  border: 1px solid transparent;
+  font-size: large;
+  color: @foreground;
+}
+
+.widget-dnd>label {
+  color: @foreground;
+}
+
+.widget-dnd>switch {
+  background: @color0;
+  color: @foreground;
+  border-radius: 6px;
+}
+
+.widget-dnd>switch:checked {
+  background: @color1;
+  border: 1px solid @color1;
+}
+
+
+/* volume & backlight widget */
+
+.widget-volume {
+  background: shade(@color0, 0.8);;
+  color: @foreground;
+  font-size: x-large;
+}
+
+
+.widget-backlight {
+  background: shade(@color0, 0.8);;
+  color: @foreground;
+  font-size: x-large;
+}
+
+/* music player widget */
+.widget-mpris {
+  background: transparent;
+  margin: 8px;
+}
+
+.widget-mpris button {
+  background-color: transparent;
+  border-radius: 6px;
+}
+
+.widget-mpris button:hover {
+  background-color: @color5;
+  color: @background;
+}
+
+
+/* sliders in backlight and volume */
+
+trough slider {
+    background: @foreground;
+}
+
+trough slider:hover {
+    background: @color5;
+}
+
+
+trough highlight {
+  background: @color5;
+}
